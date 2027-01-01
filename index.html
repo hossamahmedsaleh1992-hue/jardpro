@@ -345,6 +345,24 @@
   </section>
 
   <!-- Direct Download & 3-Step Install Guide -->
+  
+  <!-- Video Installation Guide Section -->
+  <section id="install-video" class="py-12 sm:py-16 bg-slate-100 border-y border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-6">
+        <span class="inline-block text-xs font-extrabold text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full mb-2">فيديو تعليمي — 30 ثانية</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900">شرح خطوات تثبيت تطبيق جرد برو (APK) بالفيديو</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1.5">شاهد الخطوات الأربع السريعة لتثبيت التطبيق وتجاوز تنبيه Play Protect بأمان.</p>
+      </div>
+      <div class="bg-[#0b172a] rounded-3xl p-2.5 sm:p-3.5 shadow-2xl border border-slate-800">
+        <video controls playsinline preload="metadata" poster="install_poster.jpg" class="w-full rounded-2xl aspect-video bg-black">
+          <source src="install_guide.mp4" type="video/mp4" />
+          متصفحك لا يدعم تشغيل الفيديو — يمكنك تحميل الفيديو مباشرة من <a href="install_guide.mp4" class="text-emerald-400 underline">هنا</a>.
+        </video>
+      </div>
+    </div>
+  </section>
+
   <section id="download" class="py-14 sm:py-20 bg-white border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -523,7 +541,7 @@
       </div>
 
       <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3 text-xs text-amber-900 leading-relaxed">
-        <strong>ملاحظة التثبيت:</strong> عند التحميل من خارج Google Play، يظهر تنبيه أندرويد المعتاد — اختر «التنزيل على أي حال» ثم «السماح بالتثبيت من هذا المصدر» (أو «التثبيت على أي حال» في Play Protect) لإكمال التثبيت بأمان.
+        <a href="#install-video" onclick="closeModal('downloadModal')" class="inline-flex items-center gap-1.5 text-emerald-800 underline font-extrabold mb-1.5">▶ شاهد فيديو شرح التثبيت في 30 ثانية</a><br/><strong>ملاحظة التثبيت:</strong> عند التحميل من خارج Google Play، يظهر تنبيه أندرويد المعتاد — اختر «التنزيل على أي حال» ثم «السماح بالتثبيت من هذا المصدر» (أو «التثبيت على أي حال» في Play Protect) لإكمال التثبيت بأمان.
       </div>
     </div>
   </div>
