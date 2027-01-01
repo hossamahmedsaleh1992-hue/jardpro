@@ -88,6 +88,7 @@
         <a href="#pricing" class="hover:text-emerald-400 transition-colors">الباقات والأسعار</a>
         <a href="#download" class="hover:text-emerald-400 transition-colors">التحميل والتثبيت</a>
         <a href="JardPro_Brochure.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">البروشور (PDF)</a>
+        <a href="app.html" class="text-emerald-400 hover:text-emerald-300 font-extrabold transition-colors">نسخة الآيفون (ويب)</a>
         <button type="button" id="navPrivacyBtn" class="hover:text-emerald-400 transition-colors cursor-pointer">سياسة الخصوصية</button>
       </nav>
 
@@ -161,10 +162,10 @@
               <i data-lucide="fingerprint" class="w-4 h-4 text-emerald-400"></i>
               حماية بالبصمة
             </span>
-            <button type="button" id="iosNotifyBtn" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-white/10 px-3 py-1.5 rounded-xl text-amber-300 transition-colors cursor-pointer">
-              <i data-lucide="apple" class="w-4 h-4"></i>
-              نسخة الآيفون (قريباً) — سجّل اهتمامك
-            </button>
+            <a href="app.html" class="inline-flex items-center gap-1.5 bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 px-3.5 py-1.5 rounded-xl text-emerald-200 font-bold transition-colors cursor-pointer">
+              <i data-lucide="apple" class="w-4 h-4 text-emerald-300"></i>
+              تشغيل نسخة الآيفون والويب (مجاناً)
+            </a>
           </div>
         </div>
 
@@ -865,7 +866,7 @@
       });
 
       // iOS notify button
-      document.getElementById('iosNotifyBtn').addEventListener('click', () => {
+      document.getElementById('iosNotifyBtn')?.addEventListener('click', () => {
         const msg = encodeURIComponent('السلام عليكم م. حسام، أرغب في إشعاري فور توفر نسخة الآيفون (iOS) من تطبيق جرد برو (JardPro).');
         window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank', 'noopener,noreferrer');
         showToast('تم فتح واتساب لتسجيل اهتمامك بنسخة الآيفون.');
